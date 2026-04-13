@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cricket Store</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: BLUE;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background:ORANGE ;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .card {
+            background: ORANGE;
+            width: 200px;
+            margin: 15px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+
+        footer {
+            background: BLACK;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 Cricket World Store</h1>
+    <p>Buy Best Cricket Equipment Online</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Bats</a>
+    <a href="#">Balls</a>
+    <a href="#">Kits</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <img src="data:image/avif;base64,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" alt="Bat">
+        <h3>Cricket Bat</h3>
+        <p>₹2,499</p>
+        <button onclick="addToCart('Cricket Bat')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQDVRihXOzy4fKFJXe5iamDJtkuHBrumIkw_xIP_03ic3FuNScXDCyv0SAgqd_oiR_E0zYC4QvJS33NEytzdP5MX4wgaKJdCq1uDenA8EB_" alt="Ball">
+        <h3>Cricket Ball</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('Cricket Ball')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSalU8oXHUICarTCtC5KW3XhzaCQMzWCvJa4e8OJFzIQuTVUyMB781aCILC3l2cbFQdtEJZl7O2bgGNZHYsDFmkX1zOFe5sVBE7vW2y6T-JiB4RvFQtipHSuQ" alt="Gloves">
+        <h3>Batting Gloves</h3>
+        <p>₹899</p>
+        <button onclick="addToCart('Batting Gloves')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS2FovJGW6gJTenuS-OYN2HfFyxlDOPqnJt9wWGOHn1JhM3nJFJS5Sv9oH4FOcvIGvw6wWWLwmA5I9vJeZyFRbiJu_zAPt-qwCH3SnxaNSVqB7ILMYd2hPW" alt="Kit">
+        <h3>Full Cricket Kit</h3>
+        <p>₹4,999</p>
+        <button onclick="addToCart('Full Cricket Kit')">Add to Cart</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Cricket World Store | All Rights Reserved</p>
+</footer>
+
+<script>
+    function addToCart(item) {
+        alert(item + " added to cart successfully!");
+    }
+</script>
+
+</body>
+</html>
